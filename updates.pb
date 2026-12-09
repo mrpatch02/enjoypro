@@ -1,20 +1,5 @@
 
-�
-�
-CoagentService����
-com.coagent.service!HBS-ANDROID-T3-1.0.2_20190131CoagentService"Lhttps://raw.githubusercontent.com/mrpatch02/enjoypro/main/CoagentService.apk(���2aисправление темы по головному свету. пока не все авто
-�
-
-ТВ (CTV)�̺�
-limehd.ru.ctvshka����9.9.9
-ТВ (CTV)"Ahttps://raw.githubusercontent.com/mrpatch02/enjoypro/main/CTV.apk(�̺2�Если не обновляется, удалить прошлую версию. Бороться с приложением заканчиваю. Добавил запуск локального плейлиста с ТВ, активируется в настройках. Собираете свой плейлист и пользуетесь
-�
-ru.yandex.yandexnavi.auto���"�
-ru.yandex.yandexnavi.auto��3.5_Mr_Patch_Automotiveru.yandex.yandexnavi.auto"Hhttps://raw.githubusercontent.com/mrpatch02/enjoypro/main/YandexNavi.apk(���"2�новый навигатор, естественно тяжелее штатного, естественно с багами и глюками (в основном это виджеты). откат возможен. О всех косяках писать в личку, если посыпятся ошибки, почистить кэш после обновления и перезагрузить 
-�
-HAL (YapHAL)��b�
-ru.yandex.yap.hal.services
-�S2.0.0HAL (YapHAL)"Dhttps://raw.githubusercontent.com/mrpatch02/enjoypro/main/YapHAL.apk(��b2�очередные правки работы источников звука, перезагрузить после обновления
-�
-Обновления԰��
-yandex.auto.updater���3.5Обновления"Hhttps://raw.githubusercontent.com/mrpatch02/enjoypro/main/YapUpdater.apk(԰�2Версия 3.5 (549256951)*
+�
+�
+4Обновление интерфейса (SystemUI)����
+yandex.auto.systemui���2.2.1YapSystemUI"Ihttps://raw.githubusercontent.com/mrpatch02/enjoypro/main/YapSystemUI.apk(���2sОбновлённый системный интерфейс, уменьшение статус бара на 30px.*
